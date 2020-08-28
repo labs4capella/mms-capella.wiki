@@ -4,7 +4,7 @@
 
 ### Installation Guide
 
-The installation guide can be found [here](https://github.com/labs4capella/mms-capella/docs/installation-guide.md).
+See [Installation Guide](../Installation-Guide) section.
 
 ### User Quick Start Guide
 
@@ -12,4 +12,4 @@ The user guide is provided by this add-on and accessible directly within Capella
 
 ### Developer Quick Start Guide
 
-The developer guide can be found [here](https://github.com/labs4capella/mms-capella/docs/developer-guide.md#_prepare_eclipse_development_environment).
+See [Developer Guide](../Developer-Guide) section.
