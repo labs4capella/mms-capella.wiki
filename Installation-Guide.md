@@ -17,7 +17,7 @@ They are 2 ways to install this update site:
 
 ## Offline installation
 
-- Download the [zip archive file](https://github.com/mms/mms-capella/releases) of the connector update site and copy it locally.
+- Download the [zip archive file](https://github.com/labs4capella/mms-capella/releases) of the connector update site and copy it locally.
 - From Capella, go to menu `Help` > `Install New software`
 - Work with: click on `Add...` button, then `Archive...` button
 - Select the downloaded local archive file
