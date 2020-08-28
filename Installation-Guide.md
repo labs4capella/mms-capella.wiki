@@ -9,7 +9,7 @@ They are 2 ways to install this update site:
 ## <strike>Using Github release URL</strike> (not available yet)
 
 - From Capella, go to menu `Help` > `Install New software`
-- Work with: `https://mms-capella.github.io/mms-capella/update-site`
+- Work with: `https://<Artifact Repository Manager>/mms-capella/update-site`
 - Select the check-box for `OpenMBEE` \ `MMS Connector for Capella Feature`
 - Select Next as per the instruction shown during installation
 - Restart your Capella after completion of instruction
