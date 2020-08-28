@@ -6,7 +6,7 @@ They are 2 ways to install this update site:
 - using Github release URL
 - offline installation
 
-## Using Github release URL 
+## <strike>Using Github release URL</strike> (not available yet)
 
 - From Capella, go to menu `Help` > `Install New software`
 - Work with: `https://mms-capella.github.io/mms-capella/update-site`
