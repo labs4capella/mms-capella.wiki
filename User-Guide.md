@@ -2,7 +2,7 @@
 
 ## Contents
 
-*   [Getting Started](1_gettingstarted/1_gettingstarted.html)
+*   [Getting Started](#getting-started)
 *   [User's Guide](2_userguide/2_userguide.html)
 *   [Limitations / Known Issues](3_knownissues/3_limitations_knownissues.html)
 
