@@ -3,8 +3,8 @@
 ## Contents
 
 *   [Getting Started](#getting-started)
-*   [User's Guide](2_userguide/2_userguide.html)
-*   [Limitations / Known Issues](3_knownissues/3_limitations_knownissues.html)
+*   [User's Guide](#users-guide)
+*   [Limitations / Known Issues](#limitations--known-issues)
 
 ## Getting Started
 
@@ -21,9 +21,9 @@ This user's guide provides information related to the connector usage.
 
 ### Contents
 
-*   [Export wizard](21_export_wizard.html)
-*   [Import wizard](22_import_wizard.html)
-*   [Repositories view](23_repositories_view.html)
+*   [Export wizard](#export-wizard)
+*   [Import wizard](#import-wizard)
+*   [Repositories view](#repositories-view)
 
 ### Export wizard
 
