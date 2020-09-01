@@ -8,8 +8,15 @@ See [Installation Guide](https://github.com/labs4capella/mms-capella/wiki/Instal
 
 ### User Quick Start Guide
 
-The user guide is provided by this add-on and accessible directly within Capella (see menu **Help Content**).
+See [User Guide](https://github.com/labs4capella/mms-capella/wiki/User-Guide) section.
+
+The user guide is also provided by this add-on and accessible directly within Capella (see menu **Help Content**).
 
 ### Developer Quick Start Guide
 
 See [Developer Guide](https://github.com/labs4capella/mms-capella/wiki/Developer-Guide) section.
+
+
+### Release Notes
+
+See [Release Notes](https://github.com/labs4capella/mms-capella/wiki/Release-Notes) section.
